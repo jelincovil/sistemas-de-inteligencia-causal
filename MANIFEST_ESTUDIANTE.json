@@ -1,8 +1,8 @@
 {
   "schema": "sic.student-manifest.v1",
-  "generated_at": "2026-11-22",
+  "generated_at": "2026-12-10",
   "scope": "public student repository; excludes teacher sources, solutions, truth files and generated artifacts",
-  "notebooks": 4,
+  "notebooks": 5,
   "scenarios": [
     "real/jobs",
     "real/ihdp",
@@ -93,8 +93,8 @@
     },
     {
       "path": "03_notebooks_caso_estudio/notebooks/A1_identificacion_jobs.ipynb",
-      "bytes": 32209,
-      "sha256": "0a6e0ece97d2b1f195646474e2e96f2db52ef44b6735a633b6056ae93b724f99"
+      "bytes": 36243,
+      "sha256": "18fc4445a0a3f4efdbe6289dcfebdac4d42116997cdaaacee86ab7118434db21"
     },
     {
       "path": "03_notebooks_caso_estudio/notebooks/A2_dml_ihdp_medium.ipynb",
@@ -110,6 +110,11 @@
       "path": "03_notebooks_caso_estudio/notebooks/A4_policy_uplift_ihdp.ipynb",
       "bytes": 32635,
       "sha256": "e8e024215ae9763e1d718d1e2fcf7ad6f52bde93ee46b4e54bb4fde578b80630"
+    },
+    {
+      "path": "03_notebooks_caso_estudio/notebooks/A5_panel_dml_iv.ipynb",
+      "bytes": 12275,
+      "sha256": "a73439812de24399ad575eb09ee07f445186a2894560df31e4a83c710f9b86c2"
     },
     {
       "path": "03_notebooks_caso_estudio/requirements.txt",
@@ -633,8 +638,8 @@
     },
     {
       "path": "scripts/validate_student_repo.py",
-      "bytes": 6065,
-      "sha256": "016efb385bbc758dd5bd9805a4e8fe0cf79281a71eb3ccf7c44dbbb2223b7729"
+      "bytes": 6357,
+      "sha256": "8ffe476472b2c35f7076348dd883f40310d57d68be5c4f24d68cc07e96d1564f"
     }
   ]
 }

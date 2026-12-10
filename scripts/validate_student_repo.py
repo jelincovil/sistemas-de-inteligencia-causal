@@ -39,8 +39,14 @@ for p in paths:
         violations.append(str(p))
 
 serie_a = sorted(ROOT.glob("03_notebooks_caso_estudio/notebooks/A*.ipynb"))
-if len(serie_a) != 4:
-    violations.append(f"se esperaban 4 notebooks Serie A y hay {len(serie_a)}")
+# A1–A4 are required course cases; A5 is a complementary Chapter 17 notebook.
+required_serie_a = {f"A{index}" for index in range(1, 5)}
+present_serie_a = {path.name.split("_", 1)[0] for path in serie_a}
+missing_serie_a = sorted(required_serie_a - present_serie_a)
+if missing_serie_a:
+    violations.append(
+        f"faltan notebooks Serie A obligatorios: {', '.join(missing_serie_a)}"
+    )
 _volatile = {".venv", "target", "node_modules", ".tmp", "__pycache__"}
 notebook_files = [p for p in serie_a] + (
     paths
