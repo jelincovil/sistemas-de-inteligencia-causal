@@ -350,6 +350,12 @@ def _estado_puerta(bundle: dict) -> str:
 
 
 def _abstencion_por_puerta(bundle: dict, tipo: str) -> dict | None:
+    """_abstencion_por_puerta(bundle, tipo) — la segunda frontera, común a
+efecto/consulta/heterogeneidad. Abstiene (devuelve estado=‘abstencion’,
+motivo y sin ningún número) cuando: (a) integridad_valida es False, o
+(b) _estado_puerta(bundle) devuelve ‘falla’. _estado_puerta resuelve la
+puerta en orden: integridad falsa → ‘falla’; si hay monitor.estado_puerta
+lo usa; si no, cae al puerta del manifest (o ‘desconocido’). """
     if bundle.get("integridad_valida") is False:
         return {
             "estado": "abstencion",

@@ -1,0 +1,289 @@
+{
+  "schema_version": "2.0",
+  "data_scope": "Solo observed_train y observed_validation; ningún test, truth o contrafactual.",
+  "mode": "screening_adaptativo_y_successive_halving_en_desarrollo; no_confirmatorio",
+  "primary_metric": "DR-MSE en pseudo-outcomes cross-fitted de validación; no PEHE ni tau verdadero.",
+  "schedule": {
+    "round_repeats": [
+      1,
+      3
+    ],
+    "keep_fraction": 0.5,
+    "max_finalists": 2,
+    "provisional_loss_gate": true,
+    "screen_refuted_dags_before_fitting": true,
+    "screen_failed_support_before_fitting": true
+  },
+  "dag_tests_sha256": "460840d681a4c4f6ce0eb66f35f31ec0693f580d29a69974cc4ae9cd19f05df4",
+  "baselines": [],
+  "dag_screens": [
+    {
+      "dag": "dag_completo",
+      "refuted": false,
+      "status": "discarded_before_cate_fitting",
+      "reasons": [
+        "SMD ponderado máximo por encima del umbral"
+      ],
+      "support_by_repeat": [
+        {
+          "n": 149,
+          "support_fraction": 1.0,
+          "ess_fraction": 0.7173042589976499,
+          "max_weight": 10.254081798053766,
+          "weight_p95": 4.3405703026334725,
+          "max_weighted_smd_abs": 0.36992877141855673,
+          "clipping": [
+            0.02,
+            0.98
+          ],
+          "interpretation": "Diagnóstico descriptivo con propensión estimada y pesos post-recorte; no prueba positividad poblacional ni intercambiabilidad."
+        }
+      ]
+    },
+    {
+      "dag": "dag_reducido",
+      "refuted": false,
+      "status": "discarded_before_cate_fitting",
+      "reasons": [
+        "SMD ponderado máximo por encima del umbral"
+      ],
+      "support_by_repeat": [
+        {
+          "n": 149,
+          "support_fraction": 1.0,
+          "ess_fraction": 0.8458449965962161,
+          "max_weight": 5.645036413308296,
+          "weight_p95": 4.20054946428375,
+          "max_weighted_smd_abs": 0.2738335371150188,
+          "clipping": [
+            0.02,
+            0.98
+          ],
+          "interpretation": "Diagnóstico descriptivo con propensión estimada y pesos post-recorte; no prueba positividad poblacional ni intercambiabilidad."
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "dag_completo__ipw__ridge_0.1",
+      "spec": {
+        "dag": "dag_completo",
+        "learner": "ipw",
+        "second_stage_ridge": 0.1
+      },
+      "state": "discarded_before_cate_fitting",
+      "decision_stage": "initial_dag_and_support_screen",
+      "reasons": [
+        "SMD ponderado máximo por encima del umbral"
+      ],
+      "metrics": null,
+      "repeats": [],
+      "finalist": false,
+      "eligible": false
+    },
+    {
+      "candidate_id": "dag_completo__ipw__ridge_1",
+      "spec": {
+        "dag": "dag_completo",
+        "learner": "ipw",
+        "second_stage_ridge": 1.0
+      },
+      "state": "discarded_before_cate_fitting",
+      "decision_stage": "initial_dag_and_support_screen",
+      "reasons": [
+        "SMD ponderado máximo por encima del umbral"
+      ],
+      "metrics": null,
+      "repeats": [],
+      "finalist": false,
+      "eligible": false
+    },
+    {
+      "candidate_id": "dag_completo__ipw__ridge_10",
+      "spec": {
+        "dag": "dag_completo",
+        "learner": "ipw",
+        "second_stage_ridge": 10.0
+      },
+      "state": "discarded_before_cate_fitting",
+      "decision_stage": "initial_dag_and_support_screen",
+      "reasons": [
+        "SMD ponderado máximo por encima del umbral"
+      ],
+      "metrics": null,
+      "repeats": [],
+      "finalist": false,
+      "eligible": false
+    },
+    {
+      "candidate_id": "dag_completo__dr__ridge_0.1",
+      "spec": {
+        "dag": "dag_completo",
+        "learner": "dr",
+        "second_stage_ridge": 0.1
+      },
+      "state": "discarded_before_cate_fitting",
+      "decision_stage": "initial_dag_and_support_screen",
+      "reasons": [
+        "SMD ponderado máximo por encima del umbral"
+      ],
+      "metrics": null,
+      "repeats": [],
+      "finalist": false,
+      "eligible": false
+    },
+    {
+      "candidate_id": "dag_completo__dr__ridge_1",
+      "spec": {
+        "dag": "dag_completo",
+        "learner": "dr",
+        "second_stage_ridge": 1.0
+      },
+      "state": "discarded_before_cate_fitting",
+      "decision_stage": "initial_dag_and_support_screen",
+      "reasons": [
+        "SMD ponderado máximo por encima del umbral"
+      ],
+      "metrics": null,
+      "repeats": [],
+      "finalist": false,
+      "eligible": false
+    },
+    {
+      "candidate_id": "dag_completo__dr__ridge_10",
+      "spec": {
+        "dag": "dag_completo",
+        "learner": "dr",
+        "second_stage_ridge": 10.0
+      },
+      "state": "discarded_before_cate_fitting",
+      "decision_stage": "initial_dag_and_support_screen",
+      "reasons": [
+        "SMD ponderado máximo por encima del umbral"
+      ],
+      "metrics": null,
+      "repeats": [],
+      "finalist": false,
+      "eligible": false
+    },
+    {
+      "candidate_id": "dag_reducido__ipw__ridge_0.1",
+      "spec": {
+        "dag": "dag_reducido",
+        "learner": "ipw",
+        "second_stage_ridge": 0.1
+      },
+      "state": "discarded_before_cate_fitting",
+      "decision_stage": "initial_dag_and_support_screen",
+      "reasons": [
+        "SMD ponderado máximo por encima del umbral"
+      ],
+      "metrics": null,
+      "repeats": [],
+      "finalist": false,
+      "eligible": false
+    },
+    {
+      "candidate_id": "dag_reducido__ipw__ridge_1",
+      "spec": {
+        "dag": "dag_reducido",
+        "learner": "ipw",
+        "second_stage_ridge": 1.0
+      },
+      "state": "discarded_before_cate_fitting",
+      "decision_stage": "initial_dag_and_support_screen",
+      "reasons": [
+        "SMD ponderado máximo por encima del umbral"
+      ],
+      "metrics": null,
+      "repeats": [],
+      "finalist": false,
+      "eligible": false
+    },
+    {
+      "candidate_id": "dag_reducido__ipw__ridge_10",
+      "spec": {
+        "dag": "dag_reducido",
+        "learner": "ipw",
+        "second_stage_ridge": 10.0
+      },
+      "state": "discarded_before_cate_fitting",
+      "decision_stage": "initial_dag_and_support_screen",
+      "reasons": [
+        "SMD ponderado máximo por encima del umbral"
+      ],
+      "metrics": null,
+      "repeats": [],
+      "finalist": false,
+      "eligible": false
+    },
+    {
+      "candidate_id": "dag_reducido__dr__ridge_0.1",
+      "spec": {
+        "dag": "dag_reducido",
+        "learner": "dr",
+        "second_stage_ridge": 0.1
+      },
+      "state": "discarded_before_cate_fitting",
+      "decision_stage": "initial_dag_and_support_screen",
+      "reasons": [
+        "SMD ponderado máximo por encima del umbral"
+      ],
+      "metrics": null,
+      "repeats": [],
+      "finalist": false,
+      "eligible": false
+    },
+    {
+      "candidate_id": "dag_reducido__dr__ridge_1",
+      "spec": {
+        "dag": "dag_reducido",
+        "learner": "dr",
+        "second_stage_ridge": 1.0
+      },
+      "state": "discarded_before_cate_fitting",
+      "decision_stage": "initial_dag_and_support_screen",
+      "reasons": [
+        "SMD ponderado máximo por encima del umbral"
+      ],
+      "metrics": null,
+      "repeats": [],
+      "finalist": false,
+      "eligible": false
+    },
+    {
+      "candidate_id": "dag_reducido__dr__ridge_10",
+      "spec": {
+        "dag": "dag_reducido",
+        "learner": "dr",
+        "second_stage_ridge": 10.0
+      },
+      "state": "discarded_before_cate_fitting",
+      "decision_stage": "initial_dag_and_support_screen",
+      "reasons": [
+        "SMD ponderado máximo por encima del umbral"
+      ],
+      "metrics": null,
+      "repeats": [],
+      "finalist": false,
+      "eligible": false
+    }
+  ],
+  "audit": {
+    "full_matrix_candidate_repeats": 36,
+    "full_matrix_training_crossfits": 36,
+    "full_matrix_support_fits": 36,
+    "completed_candidate_repeats": 0,
+    "dag_training_crossfits": 0,
+    "support_diagnostic_fits": 2,
+    "validation_reference_fits": 0,
+    "train_reference_fits": 0,
+    "second_stage_fits": 0,
+    "shared_nuisance_second_stage_uses": 0,
+    "training_crossfits_saved_vs_full_matrix": 36,
+    "support_fits_saved_vs_full_matrix": 34,
+    "elapsed_seconds": 0.000757042
+  },
+  "interpretation": "El descarte temprano y la reutilización de validation son exploratorios, pueden cambiar el conjunto seleccionado frente a la matriz exhaustiva y no certifican identificación, CATE individual o producción."
+}

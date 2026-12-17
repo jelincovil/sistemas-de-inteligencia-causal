@@ -1,0 +1,14 @@
+{
+  "status": "completed_discovery_no_eligible_candidates",
+  "finished_at": "2026-11-18T00:21:16.997Z",
+  "candidate_count": 12,
+  "evaluated_candidate_count": 0,
+  "finalist_count": 0,
+  "eligible_finalist_count": 0,
+  "holdout_opened": false,
+  "ledger_created": false,
+  "production_authorized": false,
+  "official_unchanged_by_workflow": true,
+  "human_evaluation_in_execution": false,
+  "confirmation_limit": "El descubrimiento reutiliza validation adaptativamente; no hay confirmación y se requieren datos realmente independientes para una evaluación futura."
+}

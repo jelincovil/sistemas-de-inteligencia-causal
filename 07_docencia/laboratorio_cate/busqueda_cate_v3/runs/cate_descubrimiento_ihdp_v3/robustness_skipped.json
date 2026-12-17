@@ -1,0 +1,11 @@
+{
+  "schema_version": "3.0",
+  "status": "skipped_preregistered_not_a_gate_or_rescue",
+  "manski_computed": false,
+  "rosenbaum_computed": false,
+  "placebo_computed": false,
+  "placebo_model_fits": 0,
+  "reason": "Manski, Rosenbaum y placebos quedan fuera de esta fase sistemática; no se calculan como gates del CATE ni para rescatar candidatos. placebo_model_fits=0.",
+  "holdout_opened": false,
+  "production_authorized": false
+}

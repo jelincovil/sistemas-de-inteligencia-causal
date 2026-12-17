@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "protocol_id": "comparacion_ipw_dml_v1",
+  "status": "paired_experimental_comparison",
+  "promotion": "none_same_dag_no_reselection",
+  "candidate_id": "013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a__013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a__dr__ridge_0.1",
+  "hypothesis_id": "013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a",
+  "source_dag_sha256": "13c0888a3f22b422ef8e38bbeb1f0c2ff443c14f6e9108401d4fd4747d376035",
+  "spec": {
+    "dag": "013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a",
+    "learner": "dr",
+    "second_stage_ridge": 0.1
+  },
+  "median_repeat": 1,
+  "median_seed": 20262139,
+  "core_gates": {
+    "support": {
+      "value": 1.0,
+      "state": "pasa",
+      "reason": "gate min_support_fraction: valor observado 1 >= umbral 0.8; resultado cumplido"
+    },
+    "ess": {
+      "value": 0.8767088499842774,
+      "state": "pasa",
+      "reason": "gate min_ess_fraction: valor observado 0.8767088499842774 >= umbral 0.2; resultado cumplido"
+    },
+    "smd": {
+      "value": 0.3258066039400947,
+      "state": "no_pasa",
+      "reason": "gate max_weighted_smd_abs: valor observado 0.3258066039400947 <= umbral 0.25; resultado no cumplido"
+    },
+    "dr_loss_ratio_to_best_baseline": {
+      "value": 1.0066088560347115,
+      "state": "no_pasa",
+      "reason": "gate ratio de medias_DR_loss/mejor_baseline_DR_loss: valor observado 1.0066088560347115 <= umbral 1; resultado no cumplido"
+    }
+  },
+  "core_gate_pass_count": 2,
+  "passes_all_core_gates": false,
+  "eligible_all_core_gates": false,
+  "production_authorized": false,
+  "holdout_opened": false,
+  "official_promoted": false,
+  "robustness_role": "posthoc_diagnostic_not_a_gate_or_rescue",
+  "upstream_validation_was_adaptive": true,
+  "independent_confirmation": false,
+  "interpretation": "Complemento DR/AIPW (Double ML) pareado, sin nueva selección: conserva 2/4 puertas y los fallos SMD y DR/baseline. Manski, Rosenbaum y placebos no rescatan al candidato, no validan CATE y no autorizan holdout, promoción ni producción."
+}

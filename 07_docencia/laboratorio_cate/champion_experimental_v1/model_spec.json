@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "candidate_id": "013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a__013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a__ipw__ridge_0.1",
+  "hypothesis": {
+    "hypothesis_id": "013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a",
+    "dag": {
+      "name": "013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "pen",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "bw",
+        "pen",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "bw",
+        "pen",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    "identification_status": "identificado",
+    "operational_note": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente."
+  },
+  "source_graph": {
+    "dag_sha256": "13c0888a3f22b422ef8e38bbeb1f0c2ff443c14f6e9108401d4fd4747d376035",
+    "variables": [
+      "ark",
+      "b.head",
+      "b.marr",
+      "birth.o",
+      "booze",
+      "bw",
+      "cig",
+      "drugs",
+      "ein",
+      "first",
+      "har",
+      "mia",
+      "mom.hs",
+      "mom.lths",
+      "mom.scoll",
+      "momage",
+      "nnhealth",
+      "outcome",
+      "pen",
+      "prenatal",
+      "preterm",
+      "sex",
+      "tex",
+      "treatment",
+      "twin",
+      "was",
+      "work.dur"
+    ],
+    "directed_edges": [
+      "ark->first",
+      "b.head->booze",
+      "b.head->outcome",
+      "bw->har",
+      "bw->outcome",
+      "bw->treatment",
+      "cig->ein",
+      "drugs->first",
+      "mom.scoll->ark",
+      "nnhealth->birth.o",
+      "nnhealth->outcome",
+      "pen->treatment",
+      "preterm->treatment",
+      "treatment->outcome",
+      "twin->har",
+      "was->booze"
+    ],
+    "treatment_parents": [
+      "bw",
+      "pen",
+      "preterm"
+    ],
+    "outcome_parents": [
+      "b.head",
+      "bw",
+      "nnhealth",
+      "treatment"
+    ],
+    "origins": [
+      {
+        "pdag_id": "b11ee1a96eaf930ac69f9e5fd95f5e3db4283d2713ad89b217a8c79a5d0935e8",
+        "pdag_graph_sha256": "85ab354a30c03b81e14b666744b55f19318fdc3fd8677b034f695c1e884ea128",
+        "pdag_source_index": 21,
+        "extension_index": 2
+      }
+    ]
+  },
+  "fitted_spec": {
+    "dag": "013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a",
+    "learner": "ipw",
+    "second_stage_ridge": 0.1
+  },
+  "feature_names": [
+    "bw",
+    "pen",
+    "preterm"
+  ],
+  "fit_configuration": {
+    "folds": 5,
+    "propensity_l2": 0.1,
+    "outcome_ridge": 1.0,
+    "probability_clip": [
+      0.02,
+      0.98
+    ],
+    "base_seed": 20261117,
+    "median_repeat": 1,
+    "candidate_seed": 20262139,
+    "second_stage_ridge": 0.1,
+    "deterministic_refit": "fit_candidate(train, operational_dag, ipw, 0.1, base_config, candidate_seed); predicciones sobre train",
+    "serialized_model_coefficients": false
+  },
+  "train_prediction_summary": {
+    "n": 448,
+    "min": -8.600016598844507,
+    "max": 16.64042865085937,
+    "mean": 5.529424754673953,
+    "sample_sd": 4.1372297690467565,
+    "sha256_f64_le": "9b1609a87801c6fe4251cd12b040643cbf49f6cb2e8bb047138a5f4882e2d8d6"
+  },
+  "interpretation": "Se conserva especificación y digest reproducible, no coeficientes privados. La interfaz operativa Z no equivale a los padres gráficos reales; el DAG no está probado."
+}

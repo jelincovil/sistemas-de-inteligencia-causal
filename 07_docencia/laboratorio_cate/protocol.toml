@@ -1,0 +1,65 @@
+# Preregistro de la evaluación aislada IHDP. No modificar tras el preregistro.
+# Los DAGs son escenarios computacionales de trabajo, no grafos sustantivos validados.
+schema_version = "1.0"
+protocol_id = "cate_ihdp_multiverso_v1"
+official_root = "../prototipo_ml_causal"
+output_root = "runs"
+scenario = "synthetic/ihdp"
+treatment = "treatment"
+outcome = "outcome"
+all_covariates = [
+  "bw", "b.head", "preterm", "birth.o", "nnhealth", "momage", "sex", "twin", "b.marr",
+  "mom.lths", "mom.hs", "mom.scoll", "cig", "first", "booze", "drugs", "work.dur",
+  "prenatal", "ark", "ein", "har", "mia", "pen", "tex", "was",
+]
+calibration_variable = "bw"
+folds = 5
+repeats = 3
+base_seed = 20261117
+placebo_repetitions = 50
+development_only = false
+refit_on_train_validation = true
+second_stage_ridge_grid = [0.1, 1.0, 10.0]
+propensity_l2 = 0.1
+outcome_ridge = 1.0
+probability_clip = [0.02, 0.98]
+
+[thresholds]
+min_support_fraction = 0.8
+min_ess_fraction = 0.2
+max_weighted_smd_abs = 0.25
+alpha_conditional_independence = 0.05
+refuted_dag_is_ineligible = true
+# Control computacional descriptivo: su incompatibilidad no bloquea esta corrida.
+negative_control_is_ineligible = false
+max_loss_ratio_to_best_baseline = 1.0
+
+[[dags]]
+name = "dag_completo"
+description = "Escenario de trabajo sintético: ajuste y padres declarados con las 25 covariables pretratamiento; no es un DAG sustantivo validado ni prueba ausencia de confusión."
+adjustment_set = [
+  "bw", "b.head", "preterm", "birth.o", "nnhealth", "momage", "sex", "twin", "b.marr",
+  "mom.lths", "mom.hs", "mom.scoll", "cig", "first", "booze", "drugs", "work.dur",
+  "prenatal", "ark", "ein", "har", "mia", "pen", "tex", "was",
+]
+treatment_parents = [
+  "bw", "b.head", "preterm", "birth.o", "nnhealth", "momage", "sex", "twin", "b.marr",
+  "mom.lths", "mom.hs", "mom.scoll", "cig", "first", "booze", "drugs", "work.dur",
+  "prenatal", "ark", "ein", "har", "mia", "pen", "tex", "was",
+]
+outcome_parents = [
+  "bw", "b.head", "preterm", "birth.o", "nnhealth", "momage", "sex", "twin", "b.marr",
+  "mom.lths", "mom.hs", "mom.scoll", "cig", "first", "booze", "drugs", "work.dur",
+  "prenatal", "ark", "ein", "har", "mia", "pen", "tex", "was",
+]
+negative_control_variable = "bw"
+test_exposure_exclusions = false
+
+[[dags]]
+name = "dag_reducido"
+description = "Escenario de trabajo sintético con seis covariables pretratamiento; sus exclusiones son refutables en desarrollo, pero no rechazarlas no verifica el grafo."
+adjustment_set = ["bw", "b.head", "preterm", "birth.o", "nnhealth", "momage"]
+treatment_parents = ["bw", "b.head", "preterm", "birth.o", "nnhealth", "momage"]
+outcome_parents = ["bw", "b.head", "preterm", "birth.o", "nnhealth", "momage"]
+negative_control_variable = "cig"
+test_exposure_exclusions = true

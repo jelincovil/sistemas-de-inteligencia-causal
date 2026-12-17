@@ -90,11 +90,13 @@ def fit_s_learner(
         if base_estimator is None
         else base_estimator
     )
+    # S-learner: aprende una sola superficie de respuesta μ(x, t), combinando tratados y controles.
     model = clone(base)
     design = np.column_stack([X_arr, t_a])
     model.fit(design, y_a)
 
     def _predict(X_new: np.ndarray) -> np.ndarray:
+        # Para cada unidad, compara qué predeciría el modelo si recibiera y si no recibiera el tratamiento.
         n = X_new.shape[0]
         ones = np.ones(n)
         zeros = np.zeros(n)
@@ -127,10 +129,12 @@ def fit_t_learner(
     else:
         m1 = clone(base_estimator)
         m0 = clone(base_estimator)
+    # T-learner: aprende por separado qué pasa con las unidades tratadas y con los controles.
     m1.fit(X_arr[mask1], y_a[mask1])
     m0.fit(X_arr[mask0], y_a[mask0])
 
     def _predict(X_new: np.ndarray) -> np.ndarray:
+        # La diferencia entre ambas predicciones es el efecto condicional estimado.
         return m1.predict(X_new) - m0.predict(X_new)
 
     return CATEModel(
@@ -164,15 +168,19 @@ def fit_x_learner(
         if base_estimator is None
         else base_estimator
     )
+    # Primero aprende por separado las respuestas de cada grupo, igual que el T-learner.
     m1 = clone(base)
     m0 = clone(base)
     m1.fit(X_arr[mask1], y_a[mask1])
     m0.fit(X_arr[mask0], y_a[mask0])
 
-    # Imputed treatment effects
+    # Ahora estima, para cada unidad, el cambio individual que habría tenido con el otro nivel de tratamiento.
+    # d1 compara el resultado real de tratados con el que habrían tenido si fueran controles.
+    # d0 compara el resultado real de controles con el que habrían tenido si fueran tratados.
     d1 = y_a[mask1] - m0.predict(X_arr[mask1])
     d0 = m1.predict(X_arr[mask0]) - y_a[mask0]
 
+    # Aprende por separado los efectos imputados de cada grupo: hacerlo de forma conjunta suele ser menos estable.
     tau1 = clone(base)
     tau0 = clone(base)
     tau1.fit(X_arr[mask1], d1)
@@ -182,13 +190,18 @@ def fit_x_learner(
         prop = LogisticRegression(max_iter=1000, random_state=random_state)
     else:
         prop = clone(propensity_estimator)
+    # Estima la propensity, o probabilidad de recibir tratamiento, dados los covariables.
     prop.fit(X_arr, t_a.astype(int))
 
     def _predict(X_new: np.ndarray) -> np.ndarray:
+        # Combina ambas estimaciones: da más peso a la experiencia del otro grupo,
+        # según qué tan probable sea recibir el tratamiento.
+        # Se usan probabilidades, no decisiones duras como “tratado” o “control”.
         if hasattr(prop, "predict_proba"):
             e = prop.predict_proba(X_new)[:, 1]
         else:
             e = np.asarray(prop.predict(X_new), dtype=float).reshape(-1)
+        # Acota las probabilidades dentro de (0, 1) para evitar una ponderación degenerada.
         e = np.clip(e, 1e-6, 1 - 1e-6)
         return e * tau0.predict(X_new) + (1.0 - e) * tau1.predict(X_new)
 
@@ -232,6 +245,9 @@ def fit_r_learner(
     else:
         mt = clone(model_t)
 
+    # R-learner (enfoque de Robinson): estima qué parte del resultado y del tratamiento
+    # explican las covariables, usando predicciones fuera de la muestra para no ajustar
+    # cada unidad con su propia fila.
     y_hat = np.zeros(n)
     t_hat = np.zeros(n)
     kf = KFold(n_splits=n_folds, shuffle=True, random_state=random_state)
@@ -246,6 +262,7 @@ def fit_r_learner(
         else:
             t_hat[te] = mt_f.predict(X_arr[te])
 
+    # Quita de Y y de T todo lo que puede explicar X, y se queda con la señal restante.
     y_res = y_a - y_hat
     t_res = t_a - t_hat
     # Avoid near-zero denominators: use residual product weights for RF/GBM
@@ -272,6 +289,8 @@ def fit_r_learner(
 
         return CATEModel(name="r_learner", _predict_fn=_predict_lin, extra={"fallback": True})
 
+    # Resuelve la ecuación de Robinson: divide los residuos y les da más peso
+    # a las unidades con mayor residuo de tratamiento (T_res²).
     target = np.zeros(n)
     target[safe] = y_res[safe] / t_res[safe]
     weights = t_res ** 2

@@ -1,0 +1,22 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	ignorecase = true
+	precomposeunicode = true
+	alternateRefsCommand = : \"$@\"
+	worktree = /Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/prototipo_ml_causal/.delta/worktrees/tb92mg8t99ad/prototipo_ml_causal
+[remote "origin"]
+	fetch = +refs/heads/*:refs/remotes/origin/*
+	url = https://github.com/jelincovil/prototipo_ml_causal.git
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
+[remote "local"]
+	url = /Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/prototipo_ml_causal/.git
+	fetch = +refs/heads/*:refs/remotes/local/*
+	receivepack = git -c receive.denyCurrentBranch=updateInstead receive-pack
+[branch "produccion-limpieza"]
+	remote = origin
+	merge = refs/heads/produccion-limpieza

@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "protocol_id": "comparacion_ipw_dml_v1",
+  "package_root": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/laboratorio_cate/comparacion_ipw_dml_v1",
+  "official_root": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/prototipo_ml_causal",
+  "official_writes": false,
+  "data": {
+    "split": "train",
+    "path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/prototipo_ml_causal/data_benchmark_causal/causal_benchmark_synthetic/datasets/synthetic/ihdp/observed_train.csv",
+    "declarations_sha256": "c66b1b0f910849d2feb6baaf1deaa8d221beb1f2aa0db447e65b86548ba07022",
+    "n_rows": 448,
+    "n_treated": 191,
+    "sha256": "9af867184cb26c7f528e792661fae1836ea342c42010fa79ea27a8c67b80825d",
+    "validation_read_by_this_package": false,
+    "test_read_by_this_package": false,
+    "counterfactuals_read_by_this_package": false
+  },
+  "sources": {
+    "frozen_config": {
+      "declared_path": "../busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/frozen_config.toml",
+      "resolved_path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/laboratorio_cate/busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/frozen_config.toml",
+      "sha256": "8fa6b32aca55cfc561dfdcd52342b08d21fd4da5873d8f05eb7ae847cf63d564"
+    },
+    "ipw_robustness": {
+      "declared_path": "../champion_experimental_v1/robustness.json",
+      "resolved_path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/laboratorio_cate/champion_experimental_v1/robustness.json",
+      "sha256": "1b41cf6e3aed901935553b6e3f0274da154bb332d17e7c81c19bede5cb65ea60"
+    },
+    "manski_result": {
+      "declared_path": "../manski_posthoc_v1/manski_result.json",
+      "resolved_path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/laboratorio_cate/manski_posthoc_v1/manski_result.json",
+      "sha256": "0d3228135127e569c9cd0faf19c3e4b4e49e7f1bd2f878d97b08cf562329d864"
+    },
+    "structure_discovery": {
+      "declared_path": "../busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/structure_discovery.json",
+      "resolved_path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/laboratorio_cate/busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/structure_discovery.json",
+      "sha256": "5a4e20f96c1cced1f1dd43420a271aae042ac9fb80585bfa98e4d815fe7d6ea6"
+    },
+    "systematic_catalog": {
+      "declared_path": "../busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/systematic_catalog.json",
+      "resolved_path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/laboratorio_cate/busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/systematic_catalog.json",
+      "sha256": "8b2bc4e1481180ec57c56c055f87a978f2e198f1641945507a2b9ac8e41d9bbf"
+    },
+    "systematic_report": {
+      "declared_path": "../busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/systematic_report.json",
+      "resolved_path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/laboratorio_cate/busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/systematic_report.json",
+      "sha256": "fadbb76898feb154d057687ba70f5f5f2c649194c803094269e4712140cb3c51"
+    }
+  },
+  "package_files": {
+    "Cargo.lock": "804431db3010fdc5377cabef4757a4e78c3be256188ee6d97490bfe8743e704e",
+    "Cargo.toml": "252df3e64a06e3438109f5cabad2eeb7165030a7c704f62db4b35040b32df74f",
+    "README.md": "5aeec22b9c8f08a0eee9524ea87b41fe8ab386a06eac729d1706cb78a5dfb384",
+    "protocol.toml": "be6d4fe3dffbf6a0908c9919a44b4ead8ecce3b46ebb3457f6fc1499f56e0b26",
+    "src/lib.rs": "5a66a5193d7915f9755a9e025b42114eeb9fc3c0107047d0c1caf825bdb9b20f",
+    "src/main.rs": "349a8052909a52cbaf3ca4a7183fb7eedc47eeefa72134d7a06c3165b8a5817c"
+  }
+}

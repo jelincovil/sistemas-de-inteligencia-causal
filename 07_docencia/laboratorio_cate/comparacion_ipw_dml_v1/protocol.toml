@@ -1,0 +1,37 @@
+# Comparación pareada: IPW sellado y DR/AIPW (Double ML) sobre el mismo DAG y train.
+# Sin reselección, promoción ni holdout; los métodos y semillas quedan congelados.
+schema_version = "1.0"
+protocol_id = "comparacion_ipw_dml_v1"
+execution_authorized = true
+status = "paired_experimental_comparison"
+promotion = "none_same_dag_no_reselection"
+candidate_id = "013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a__013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a__dr__ridge_0.1"
+hypothesis_id = "013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a"
+source_dag_sha256 = "13c0888a3f22b422ef8e38bbeb1f0c2ff443c14f6e9108401d4fd4747d376035"
+learner = "dr"
+second_stage_ridge = 0.1
+median_repeat = 1
+placebo_repetitions = 20
+alpha = 0.05
+eligible_all_core_gates = false
+production_authorized = false
+holdout_opened = false
+official_promoted = false
+negative_control_is_ineligible = false
+
+[source]
+frozen_config = "../busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/frozen_config.toml"
+systematic_report = "../busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/systematic_report.json"
+systematic_catalog = "../busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/systematic_catalog.json"
+structure_discovery = "../busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/structure_discovery.json"
+manski_result = "../manski_posthoc_v1/manski_result.json"
+ipw_robustness = "../champion_experimental_v1/robustness.json"
+
+[source.sha256]
+frozen_config = "8fa6b32aca55cfc561dfdcd52342b08d21fd4da5873d8f05eb7ae847cf63d564"
+systematic_report = "fadbb76898feb154d057687ba70f5f5f2c649194c803094269e4712140cb3c51"
+systematic_catalog = "8b2bc4e1481180ec57c56c055f87a978f2e198f1641945507a2b9ac8e41d9bbf"
+structure_discovery = "5a4e20f96c1cced1f1dd43420a271aae042ac9fb80585bfa98e4d815fe7d6ea6"
+manski_result = "0d3228135127e569c9cd0faf19c3e4b4e49e7f1bd2f878d97b08cf562329d864"
+train = "9af867184cb26c7f528e792661fae1836ea342c42010fa79ea27a8c67b80825d"
+ipw_robustness = "1b41cf6e3aed901935553b6e3f0274da154bb332d17e7c81c19bede5cb65ea60"

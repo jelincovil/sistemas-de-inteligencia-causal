@@ -1,0 +1,14 @@
+[
+  {
+    "split": "train",
+    "path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/prototipo_ml_causal/data_benchmark_causal/causal_benchmark_synthetic/datasets/synthetic/ihdp/observed_train.csv",
+    "n_rows": 448,
+    "sha256": "9af867184cb26c7f528e792661fae1836ea342c42010fa79ea27a8c67b80825d"
+  },
+  {
+    "split": "validation",
+    "path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/prototipo_ml_causal/data_benchmark_causal/causal_benchmark_synthetic/datasets/synthetic/ihdp/observed_validation.csv",
+    "n_rows": 149,
+    "sha256": "520c6f6144d5bfdaea0a9fda60f7193586fda9978682dd8f3b20598bd901413e"
+  }
+]

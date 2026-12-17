@@ -1,0 +1,11 @@
+[package]
+name = "forensics_v3_report"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.104"
+laboratorio_cate_busqueda_cate_v3 = { path = "../busqueda_cate_v3" }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = { version = "1.0.154", features = ["float_roundtrip"] }
+sha2 = "0.11.1"

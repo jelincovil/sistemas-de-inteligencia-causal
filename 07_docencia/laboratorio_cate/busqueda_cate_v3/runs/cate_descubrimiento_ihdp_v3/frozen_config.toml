@@ -1,0 +1,53 @@
+# Preregistro v3 autorizado para discovery/development; holdout siempre prohibido.
+schema_version = "3.0"
+protocol_id = "cate_descubrimiento_ihdp_v3"
+official_root = "../../prototipo_ml_causal"
+output_root = "runs"
+scenario = "synthetic/ihdp"
+execution_authorized = true
+repeats = 3
+v1_run = "../descubrimiento/runs/cate_descubrimiento_ihdp_v1"
+
+[base]
+treatment = "treatment"
+outcome = "outcome"
+all_covariates = [
+  "bw", "b.head", "preterm", "birth.o", "nnhealth", "momage", "sex", "twin", "b.marr",
+  "mom.lths", "mom.hs", "mom.scoll", "cig", "first", "booze", "drugs", "work.dur",
+  "prenatal", "ark", "ein", "har", "mia", "pen", "tex", "was",
+]
+calibration_variable = "bw"
+folds = 5
+base_seed = 20261117
+placebo_repetitions = 20
+second_stage_ridge_grid = [0.1, 1.0, 10.0]
+propensity_l2 = 0.1
+outcome_ridge = 1.0
+probability_clip = [0.02, 0.98]
+
+[base.thresholds]
+min_support_fraction = 0.8
+min_ess_fraction = 0.2
+max_weighted_smd_abs = 0.25
+alpha_conditional_independence = 0.05
+refuted_dag_is_ineligible = true
+negative_control_is_ineligible = false
+max_loss_ratio_to_best_baseline = 1.0
+
+[discovery]
+provisional_loss_gate = true
+screen_refuted_dags_before_fitting = true
+screen_failed_support_before_fitting = true
+
+[structure]
+bootstrap_replicates = 8
+seed = 20261118
+alphas = [0.01, 0.05]
+max_conditioning_sets = [1, 2]
+
+[identification]
+max_undirected_edges = 20
+max_orientation_states = 50000
+max_dags_per_pdag = 128
+max_adjustment_states_per_dag = 50000
+max_adjustment_sets_per_dag = 128

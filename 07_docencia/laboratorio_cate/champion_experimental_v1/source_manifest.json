@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "protocol_id": "champion_experimental_v1",
+  "package_root": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/laboratorio_cate/champion_experimental_v1",
+  "official_root": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/prototipo_ml_causal",
+  "official_writes": false,
+  "data": {
+    "split": "train",
+    "path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/prototipo_ml_causal/data_benchmark_causal/causal_benchmark_synthetic/datasets/synthetic/ihdp/observed_train.csv",
+    "declarations_sha256": "c66b1b0f910849d2feb6baaf1deaa8d221beb1f2aa0db447e65b86548ba07022",
+    "n_rows": 448,
+    "n_treated": 191,
+    "sha256": "9af867184cb26c7f528e792661fae1836ea342c42010fa79ea27a8c67b80825d",
+    "validation_read_by_this_package": false,
+    "test_read_by_this_package": false,
+    "counterfactuals_read_by_this_package": false
+  },
+  "sources": {
+    "frozen_config": {
+      "declared_path": "../busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/frozen_config.toml",
+      "resolved_path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/laboratorio_cate/busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/frozen_config.toml",
+      "sha256": "8fa6b32aca55cfc561dfdcd52342b08d21fd4da5873d8f05eb7ae847cf63d564"
+    },
+    "manski_result": {
+      "declared_path": "../manski_posthoc_v1/manski_result.json",
+      "resolved_path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/laboratorio_cate/manski_posthoc_v1/manski_result.json",
+      "sha256": "0d3228135127e569c9cd0faf19c3e4b4e49e7f1bd2f878d97b08cf562329d864"
+    },
+    "structure_discovery": {
+      "declared_path": "../busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/structure_discovery.json",
+      "resolved_path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/laboratorio_cate/busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/structure_discovery.json",
+      "sha256": "5a4e20f96c1cced1f1dd43420a271aae042ac9fb80585bfa98e4d815fe7d6ea6"
+    },
+    "systematic_catalog": {
+      "declared_path": "../busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/systematic_catalog.json",
+      "resolved_path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/laboratorio_cate/busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/systematic_catalog.json",
+      "sha256": "8b2bc4e1481180ec57c56c055f87a978f2e198f1641945507a2b9ac8e41d9bbf"
+    },
+    "systematic_report": {
+      "declared_path": "../busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/systematic_report.json",
+      "resolved_path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/laboratorio_cate/busqueda_cate_v3/runs/cate_descubrimiento_ihdp_v3/systematic_report.json",
+      "sha256": "fadbb76898feb154d057687ba70f5f5f2c649194c803094269e4712140cb3c51"
+    }
+  },
+  "package_files": {
+    "Cargo.lock": "9aa830d76633b91682a98fb4e3f00b8164708cb126d6214210149d6d1da6137b",
+    "Cargo.toml": "995dd739b3fbd11de86dd4d3f671dfd93892447e5041ad4b44916c2bbd1ae0b6",
+    "README.md": "ed487dd9ff7aa0b69bd90ff728257318e73e38e699983751f7e276347c701608",
+    "protocol.toml": "722091429c1904f131e62d988bcd10ef387b36612a67ca8c4eaa1e8e4e76fc55",
+    "src/lib.rs": "36dff8767cb329088406bd412dfa2342fe044e5b752f974f4f313d30871eace4",
+    "src/main.rs": "106eab3ed146ccaf6079f80ad9989766915e461da5db4d7362695a934c8e5776"
+  }
+}

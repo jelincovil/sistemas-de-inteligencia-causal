@@ -1,0 +1,354 @@
+{
+  "schema_version": "1.0",
+  "protocol_id": "comparacion_ipw_dml_v1",
+  "candidate_id": "013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a__013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a__dr__ridge_0.1",
+  "status": "posthoc_diagnostic_not_a_gate_or_rescue",
+  "alpha": 0.05,
+  "median_repeat": 1,
+  "candidate_seed": 20262139,
+  "rosenbaum_reference_seed": 20338894,
+  "reference_dr_ate": 5.093920390145888,
+  "manski": {
+    "schema_version": "1.0",
+    "status": "posthoc_diagnostic_not_a_gate_or_rescue",
+    "candidate_id": "013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a__013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a__ipw__ridge_0.1",
+    "source_dag_sha256": "13c0888a3f22b422ef8e38bbeb1f0c2ff443c14f6e9108401d4fd4747d376035",
+    "input": "observed_train.csv",
+    "input_sha256": "9af867184cb26c7f528e792661fae1836ea342c42010fa79ea27a8c67b80825d",
+    "method": "Manski ATE bounds without conditional ignorability",
+    "n": 448,
+    "n_treated": 191,
+    "p_treated": 0.4263392857142857,
+    "mean_y_d1": 56.95834547192462,
+    "mean_y_d0": 46.63163455624414,
+    "support_y": [
+      10.407453515705225,
+      96.54062761033518
+    ],
+    "support_source": "observed sample minimum and maximum; population support not guaranteed",
+    "e_y1": [
+      30.253927541682692,
+      79.6651457165039
+    ],
+    "e_y0": [
+      31.187843085835805,
+      67.90979900564456
+    ],
+    "ate": [
+      -37.655871463961866,
+      48.47730263066809
+    ],
+    "width": 86.13317409462996,
+    "includes_zero": true,
+    "point_identified": false,
+    "uses_candidate_model": false,
+    "changes_previous_gates": false,
+    "holdout_opened": false,
+    "cate_bound": false
+  },
+  "rosenbaum": {
+    "n_pairs": 191,
+    "n_zero_differences": 0,
+    "calibration": "Emparejamiento greedy sin reemplazo por distancia absoluta de logit y Wilcoxon de rangos con signo; aproximación normal unilateral con suma de rangos al cuadrado, retícula Gamma=1.0,...,10.0 con paso 0.25; último Gamma con p_upper <= 0.05: 2.00",
+    "gamma_at_one_p_upper": 2.1541371290070586e-9,
+    "gamma_critical_alpha_0_05": 2.0,
+    "grid_max_reached": false,
+    "curve": [
+      {
+        "gamma": 1.0,
+        "statistic": 13660.0,
+        "z_upper": 5.871900441627536,
+        "p_upper": 2.1541371290070586e-9
+      },
+      {
+        "gamma": 1.25,
+        "statistic": 13660.0,
+        "z_upper": 4.568597692607855,
+        "p_upper": 2.4549910963521435e-6
+      },
+      {
+        "gamma": 1.5,
+        "statistic": 13660.0,
+        "z_upper": 3.546693407221032,
+        "p_upper": 0.00019504915946553036
+      },
+      {
+        "gamma": 1.75,
+        "statistic": 13660.0,
+        "z_upper": 2.7060303102216405,
+        "p_upper": 0.0034046414618971823
+      },
+      {
+        "gamma": 2.0,
+        "statistic": 13660.0,
+        "z_upper": 1.9909925594492885,
+        "p_upper": 0.02324085054127593
+      },
+      {
+        "gamma": 2.25,
+        "statistic": 13660.0,
+        "z_upper": 1.367757159859665,
+        "p_upper": 0.08569405446600452
+      },
+      {
+        "gamma": 2.5,
+        "statistic": 13660.0,
+        "z_upper": 0.8143388644457806,
+        "p_upper": 0.20772542126678228
+      },
+      {
+        "gamma": 2.75,
+        "statistic": 13660.0,
+        "z_upper": 0.31570038346012697,
+        "p_upper": 0.376114977403854
+      },
+      {
+        "gamma": 3.0,
+        "statistic": 13660.0,
+        "z_upper": -0.13886606574256782,
+        "p_upper": 0.555222014244573
+      },
+      {
+        "gamma": 3.25,
+        "statistic": 13660.0,
+        "z_upper": -0.5572385163495726,
+        "p_upper": 0.7113177853441781
+      },
+      {
+        "gamma": 3.5,
+        "statistic": 13660.0,
+        "z_upper": -0.9453719457587526,
+        "p_upper": 0.8277654849291203
+      },
+      {
+        "gamma": 3.75,
+        "statistic": 13660.0,
+        "z_upper": -1.3078713105731554,
+        "p_upper": 0.9045415137339016
+      },
+      {
+        "gamma": 4.0,
+        "statistic": 13660.0,
+        "z_upper": -1.6483674213918815,
+        "p_upper": 0.950361352940676
+      },
+      {
+        "gamma": 4.25,
+        "statistic": 13660.0,
+        "z_upper": -1.9697714062530456,
+        "p_upper": 0.9755677146376447
+      },
+      {
+        "gamma": 4.5,
+        "statistic": 13660.0,
+        "z_upper": -2.27445172916352,
+        "p_upper": 0.9885305808602629
+      },
+      {
+        "gamma": 4.75,
+        "statistic": 13660.0,
+        "z_upper": -2.5643602828501453,
+        "p_upper": 0.9948316909312183
+      },
+      {
+        "gamma": 5.0,
+        "statistic": 13660.0,
+        "z_upper": -2.8411240929077652,
+        "p_upper": 0.9977522592024446
+      },
+      {
+        "gamma": 5.25,
+        "statistic": 13660.0,
+        "z_upper": -3.106113250875775,
+        "p_upper": 0.9990521794593586
+      },
+      {
+        "gamma": 5.5,
+        "statistic": 13660.0,
+        "z_upper": -3.3604920708718122,
+        "p_upper": 0.9996109811511832
+      },
+      {
+        "gamma": 5.75,
+        "statistic": 13660.0,
+        "z_upper": -3.605258184459914,
+        "p_upper": 0.9998440786133791
+      },
+      {
+        "gamma": 6.0,
+        "statistic": 13660.0,
+        "z_upper": -3.841272817510831,
+        "p_upper": 0.9999388010018833
+      },
+      {
+        "gamma": 6.25,
+        "statistic": 13660.0,
+        "z_upper": -4.069284522436892,
+        "p_upper": 0.999976421132997
+      },
+      {
+        "gamma": 6.5,
+        "statistic": 13660.0,
+        "z_upper": -4.289947986001494,
+        "p_upper": 0.9999910642509807
+      },
+      {
+        "gamma": 6.75,
+        "statistic": 13660.0,
+        "z_upper": -4.503839085125347,
+        "p_upper": 0.9999966631625241
+      },
+      {
+        "gamma": 7.0,
+        "statistic": 13660.0,
+        "z_upper": -4.711467050990243,
+        "p_upper": 0.9999987703006511
+      },
+      {
+        "gamma": 7.25,
+        "statistic": 13660.0,
+        "z_upper": -4.91328438083668,
+        "p_upper": 0.9999995521838966
+      },
+      {
+        "gamma": 7.5,
+        "statistic": 13660.0,
+        "z_upper": -5.109694978300499,
+        "p_upper": 0.9999998386603367
+      },
+      {
+        "gamma": 7.75,
+        "statistic": 13660.0,
+        "z_upper": -5.301060887855826,
+        "p_upper": 0.9999999424341623
+      },
+      {
+        "gamma": 8.0,
+        "statistic": 13660.0,
+        "z_upper": -5.487707904108832,
+        "p_upper": 0.9999999796408691
+      },
+      {
+        "gamma": 8.25,
+        "statistic": 13660.0,
+        "z_upper": -5.669930273577107,
+        "p_upper": 0.9999999928572182
+      },
+      {
+        "gamma": 8.5,
+        "statistic": 13660.0,
+        "z_upper": -5.84799465914752,
+        "p_upper": 0.9999999975123276
+      },
+      {
+        "gamma": 8.75,
+        "statistic": 13660.0,
+        "z_upper": -6.0221435013965126,
+        "p_upper": 0.9999999991393892
+      },
+      {
+        "gamma": 9.0,
+        "statistic": 13660.0,
+        "z_upper": -6.192597883378642,
+        "p_upper": 0.9999999997040971
+      },
+      {
+        "gamma": 9.25,
+        "statistic": 13660.0,
+        "z_upper": -6.359559984188717,
+        "p_upper": 0.9999999998988337
+      },
+      {
+        "gamma": 9.5,
+        "statistic": 13660.0,
+        "z_upper": -6.523215190020496,
+        "p_upper": 0.999999999965592
+      },
+      {
+        "gamma": 9.75,
+        "statistic": 13660.0,
+        "z_upper": -6.683733918438748,
+        "p_upper": 0.9999999999883535
+      },
+      {
+        "gamma": 10.0,
+        "statistic": 13660.0,
+        "z_upper": -6.841273201308456,
+        "p_upper": 0.9999999999960754
+      }
+    ],
+    "interpretation": "Sensibilidad global del contraste de rangos con signo en pares emparejados; no es un análisis DR ni un CATE y no calcula ni selecciona scores individuales. No certifica causalidad ni demuestra ausencia de confusión no medida."
+  },
+  "treatment_assignment_placebo": {
+    "diagnostic": "asignación_de_tratamiento_permutada_bajo_independencia_con_Y_y_X",
+    "repetitions": 20,
+    "observed_effect": 5.346101001858992,
+    "null_mean": -0.058621511513864355,
+    "null_sd": 0.8157675939221353,
+    "null_quantile_0_025": -2.0477891127561176,
+    "null_quantile_0_975": 1.0953066507022455,
+    "randomization_p_two_sided": 0.047619047619047616,
+    "compatible_with_constructed_null": false,
+    "mechanism_and_limit": "Contraste del sharp null global y de la implementación bajo asignación permutada. Rechazar este nulo no es un fallo del learner ni evidencia de confusión: puede reflejar un efecto real. No alimenta la puerta de elegibilidad ni de holdout. El p bilateral incorpora (+1)/(R+1).",
+    "null_effects": [
+      0.7871775390023247,
+      -0.03035761248308114,
+      1.0953066507022455,
+      0.6066417210323379,
+      0.22585115423267735,
+      -1.0674537425316524,
+      -0.8308817566943709,
+      -0.8302181312968772,
+      0.8888049358521323,
+      -0.6030036032772285,
+      0.3167812658490821,
+      -0.9348834684195466,
+      0.7595402140880465,
+      -0.1192623170083025,
+      -2.0477891127561176,
+      0.07701734964573444,
+      0.6656386528008923,
+      -0.14561916881120704,
+      -0.5274588198658003,
+      0.5417380196614244
+    ]
+  },
+  "negative_control_outcome_placebo": {
+    "diagnostic": "variable_de_control_negativo_del_DAG_permutada_independientemente",
+    "repetitions": 20,
+    "observed_effect": -0.00017074333386133455,
+    "null_mean": -0.001963372977462745,
+    "null_sd": 0.09959781631637758,
+    "null_quantile_0_025": -0.16551505686193063,
+    "null_quantile_0_975": 0.15789069970876365,
+    "randomization_p_two_sided": 1.0,
+    "compatible_with_constructed_null": true,
+    "mechanism_and_limit": "Usa DagSpec.negative_control_variable como resultado computacional, no config.calibration_variable. El p bilateral compara el efecto observado con el nulo permutado e incluye (+1)/(R+1), incluso si la dispersión es cero. La variable se declara sintética: no es un control negativo sustantivo validado; no rechazar no verifica identificación y rechazar no localiza confusión.",
+    "null_effects": [
+      -0.12472153438731086,
+      -0.026908458063610585,
+      0.08878340144744425,
+      -0.16551505686193063,
+      -0.0624223300453942,
+      -0.06711149645905566,
+      0.14611673975634526,
+      -0.15857317646451824,
+      -0.07220610040861657,
+      0.08168622853098763,
+      0.15789069970876365,
+      0.03136157077376413,
+      -0.024531901375193656,
+      0.027329160728319788,
+      0.12047493760736692,
+      0.04410024374315747,
+      -0.011362444745655514,
+      -0.13992388211681275,
+      0.06165160026223807,
+      0.054614338820456465
+    ]
+  },
+  "negative_control_is_ineligible": false,
+  "diagnostics_change_core_gates": false,
+  "holdout_opened": false,
+  "interpretation": "Diagnósticos post hoc en train. Manski es ATE global ilustrativo; Rosenbaum es otro contraste emparejado. Rechazar el sharp null de asignación no es fallo del learner ni evidencia de confusión. bw es control negativo computacional/sintético, no sustantivo validado. Ningún resultado cambia las puertas ni autoriza producción."
+}

@@ -1,0 +1,11 @@
+# pack-refs with: sorted
+8abd92d92625f792f7220380ba6cc88dbbce2e20 refs/heads/demo/mejora-paso-a-paso
+705282b9ec9d5ddee90d6f80074d7daf2fbcb912 refs/heads/main
+8abd92d92625f792f7220380ba6cc88dbbce2e20 refs/remotes/origin/demo/mejora-paso-a-paso
+705282b9ec9d5ddee90d6f80074d7daf2fbcb912 refs/remotes/origin/main
+705282b9ec9d5ddee90d6f80074d7daf2fbcb912 refs/tags/extension-dml-iv-v1.0
+f0713f0007e205f9318d9e0b28b275aa62128a7c refs/tags/v1.0.0
+0477f8ea31214155d211b44baaaf5b1d04f43d47 refs/tags/v1.0.1
+ec255d2416a223f8cb1e6b6986763bc3b8be9a40 refs/tags/v1.0.2
+f644a685c8545a8594497f73dcd1db576e504255 refs/tags/v1.0.3
+4f298f9251b1a861ab5c224fa4118ee93adcc322 refs/tags/v1.0.4

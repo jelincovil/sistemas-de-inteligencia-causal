@@ -305,6 +305,8 @@ def dml_pliv(Y, D, Z, X, K=5, seed=0):
 Sobre el conjunto #code[close_college], los controles son #code[black], #code[smsa], #code[south] y #code[married]; no se incluye #code[exper] porque es función de la escolaridad (@cap-ingenieria-datos-causales). Un intervalo de Anderson-Rubin se obtiene con la rejilla de valores de $theta$ y el estadístico de la @sec-cap17_dmliv.
 ]
 
+*Ejemplo aplicable A5.* El notebook `03_notebooks_caso_estudio/notebooks/A5_panel_dml_iv.ipynb` proporciona un recorrido mínimo y autocontenido: genera un panel balanceado con efecto verdadero conocido, estima $theta = 1$ mediante la transformación within y `GroupKFold`, y reproduce un DML-IV con instrumentos fuerte y débil. Los datos se crean en el propio notebook; la extensión `07_docencia/semana_4_proyecto/extension_dml_iv/` desarrolla el caso IV completo con salida JSON y controles alternativos.
+
 == Riesgos, límites y sensibilidad
 <sec-cap17_riesgos>
 

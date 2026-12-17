@@ -1,0 +1,227 @@
+{
+  "schema_version": "2.0",
+  "protocol_id": "cate_descubrimiento_ihdp_v1",
+  "created_at": "2026-11-18T00:21:16.605Z",
+  "config_sha256": "f58d13c21b9a64e45ce1ac98f69db205286650a8f452164c5e7be69e57aa5b64",
+  "discovery_code_sha256": "2883e79b6f9f1fe789226ecbd057078aa80299d3939d46f9bf57a8cb2bb0cb1c",
+  "parent_code_sha256": "602c7150d5434422807ef2e637450dab52190139ffa2559d84bbffc9294193b6",
+  "protocol_document_sha256": "2a2688b89b7d08f9181bf22ab5718f247be47809b25d5b47e737a7d08af410e3",
+  "parent_protocol_document_sha256": "aa2dd45803f08a0638ecc7496fa172ae9bad059e52a860e84afcd9dd979b627c",
+  "dataset_declaration_sha256": "fb08d60fb571cae0b118aa849618014a62fd46665caaa9474b7f1a3b17e638a3",
+  "development_inputs": [
+    {
+      "split": "train",
+      "path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/prototipo_ml_causal/data_benchmark_causal/causal_benchmark_synthetic/datasets/synthetic/ihdp/observed_train.csv",
+      "n_rows": 448,
+      "sha256": "9af867184cb26c7f528e792661fae1836ea342c42010fa79ea27a8c67b80825d"
+    },
+    {
+      "split": "validation",
+      "path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/prototipo_ml_causal/data_benchmark_causal/causal_benchmark_synthetic/datasets/synthetic/ihdp/observed_validation.csv",
+      "n_rows": 149,
+      "sha256": "520c6f6144d5bfdaea0a9fda60f7193586fda9978682dd8f3b20598bd901413e"
+    }
+  ],
+  "official_snapshot": {
+    "head": "705282b9ec9d5ddee90d6f80074d7daf2fbcb912",
+    "status_sha256": "2cab62662903a4950ed929349779fc5ebfbb06d6d11d27b50a449cd70ac17b02",
+    "unstaged_diff_sha256": "49e419196f859bb0988af42f01ef956d9b7b896389d618a2a9f701f2dac4fe22",
+    "head_diff_sha256": "49e419196f859bb0988af42f01ef956d9b7b896389d618a2a9f701f2dac4fe22",
+    "untracked_content_sha256": "b3cb2d4d05bc3f3e799be90caf7ee6615edb22c2313e41502319b61492002a4a"
+  },
+  "parent_holdout_ledger_sha256": "b9e742e68bb0395a346ad76145760bd51ad92ccf994713385aa23947b561d36e",
+  "config": {
+    "schema_version": "2.0",
+    "protocol_id": "cate_descubrimiento_ihdp_v1",
+    "official_root": "../../prototipo_ml_causal",
+    "output_root": "runs",
+    "scenario": "synthetic/ihdp",
+    "base": {
+      "treatment": "treatment",
+      "outcome": "outcome",
+      "all_covariates": [
+        "bw",
+        "b.head",
+        "preterm",
+        "birth.o",
+        "nnhealth",
+        "momage",
+        "sex",
+        "twin",
+        "b.marr",
+        "mom.lths",
+        "mom.hs",
+        "mom.scoll",
+        "cig",
+        "first",
+        "booze",
+        "drugs",
+        "work.dur",
+        "prenatal",
+        "ark",
+        "ein",
+        "har",
+        "mia",
+        "pen",
+        "tex",
+        "was"
+      ],
+      "calibration_variable": "bw",
+      "folds": 5,
+      "base_seed": 20261117,
+      "placebo_repetitions": 20,
+      "second_stage_ridge_grid": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "propensity_l2": 0.1,
+      "outcome_ridge": 1.0,
+      "probability_clip": [
+        0.02,
+        0.98
+      ],
+      "thresholds": {
+        "min_support_fraction": 0.8,
+        "min_ess_fraction": 0.2,
+        "max_weighted_smd_abs": 0.25,
+        "alpha_conditional_independence": 0.05,
+        "refuted_dag_is_ineligible": true,
+        "negative_control_is_ineligible": false,
+        "max_loss_ratio_to_best_baseline": 1.0
+      },
+      "dags": [
+        {
+          "name": "dag_completo",
+          "description": "Escenario sintético con las 25 covariables pretratamiento; no es un DAG sustantivo validado.",
+          "adjustment_set": [
+            "bw",
+            "b.head",
+            "preterm",
+            "birth.o",
+            "nnhealth",
+            "momage",
+            "sex",
+            "twin",
+            "b.marr",
+            "mom.lths",
+            "mom.hs",
+            "mom.scoll",
+            "cig",
+            "first",
+            "booze",
+            "drugs",
+            "work.dur",
+            "prenatal",
+            "ark",
+            "ein",
+            "har",
+            "mia",
+            "pen",
+            "tex",
+            "was"
+          ],
+          "treatment_parents": [
+            "bw",
+            "b.head",
+            "preterm",
+            "birth.o",
+            "nnhealth",
+            "momage",
+            "sex",
+            "twin",
+            "b.marr",
+            "mom.lths",
+            "mom.hs",
+            "mom.scoll",
+            "cig",
+            "first",
+            "booze",
+            "drugs",
+            "work.dur",
+            "prenatal",
+            "ark",
+            "ein",
+            "har",
+            "mia",
+            "pen",
+            "tex",
+            "was"
+          ],
+          "outcome_parents": [
+            "bw",
+            "b.head",
+            "preterm",
+            "birth.o",
+            "nnhealth",
+            "momage",
+            "sex",
+            "twin",
+            "b.marr",
+            "mom.lths",
+            "mom.hs",
+            "mom.scoll",
+            "cig",
+            "first",
+            "booze",
+            "drugs",
+            "work.dur",
+            "prenatal",
+            "ark",
+            "ein",
+            "har",
+            "mia",
+            "pen",
+            "tex",
+            "was"
+          ],
+          "negative_control_variable": "bw",
+          "test_exposure_exclusions": false
+        },
+        {
+          "name": "dag_reducido",
+          "description": "Escenario sintético con seis covariables; sus exclusiones son comprobables, no automáticamente verdaderas.",
+          "adjustment_set": [
+            "bw",
+            "b.head",
+            "preterm",
+            "birth.o",
+            "nnhealth",
+            "momage"
+          ],
+          "treatment_parents": [
+            "bw",
+            "b.head",
+            "preterm",
+            "birth.o",
+            "nnhealth",
+            "momage"
+          ],
+          "outcome_parents": [
+            "bw",
+            "b.head",
+            "preterm",
+            "birth.o",
+            "nnhealth",
+            "momage"
+          ],
+          "negative_control_variable": "cig",
+          "test_exposure_exclusions": true
+        }
+      ]
+    },
+    "discovery": {
+      "round_repeats": [
+        1,
+        3
+      ],
+      "keep_fraction": 0.5,
+      "max_finalists": 2,
+      "provisional_loss_gate": true,
+      "screen_refuted_dags_before_fitting": true,
+      "screen_failed_support_before_fitting": true
+    }
+  },
+  "scope_and_permissions": "Solo train, validation y splits.json; escritura exclusiva bajo descubrimiento/runs. Sin test, holdout, truth, contrafactuales, PEHE, promoción o modificación de v1.",
+  "holdout_access_implemented": false
+}

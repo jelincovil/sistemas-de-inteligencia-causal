@@ -1,0 +1,1665 @@
+{
+  "schema_version": "3.0",
+  "protocol_id": "cate_descubrimiento_ihdp_v3",
+  "created_at": "2026-11-18T03:07:17.380Z",
+  "config_sha256": "8fa6b32aca55cfc561dfdcd52342b08d21fd4da5873d8f05eb7ae847cf63d564",
+  "v3_sources": {
+    "Cargo.lock": "ae65ed5616b6ad2628fb3e60abb6f2414c0381cc93fe14c7b48115f2cabc47cc",
+    "Cargo.toml": "fbe5dcdd248b614df4952a635e7c055bc2141e4268a3692c8057627e1b24d2f7",
+    "PLAN.md": "7d1a12bf4d343673d75f65ec8559ec872a3d5eab4ce7c7a85dcb2f6e7e4be27f",
+    "README.md": "0db52b3a2e9aec3ff772cefe38a615c43f4db566609c9f04c42b09809423e3f5",
+    "docs/PROTOCOLO_DESCUBRIMIENTO_V3.md": "e0ec0d695289e77e921f27fbc20f0d00a69cb5789e1104290f42fc4bcdb23255",
+    "protocol.toml": "8fa6b32aca55cfc561dfdcd52342b08d21fd4da5873d8f05eb7ae847cf63d564",
+    "src/config.rs": "a86a8efd2bf666e28d716a126193af0d4ea609c3503e8e0cd65b24b9d127050b",
+    "src/exclusions.rs": "5f8b547d776b453defa8fb55ffc647b69334980f75000f80c735cf9b7a4ce6e1",
+    "src/identification.rs": "cebfb6231d5e5aaf8f0f69e7cf8a4359df0e99e8701e65fbdf076f3718aa17f6",
+    "src/lib.rs": "890b658b234e58f17ffefd7d88d3dc6158e3738e63d047e5f1a860577abbec85",
+    "src/main.rs": "08b41470a11ec703dd41a3ef9656f1ee0718dc29b6e08335ae2229c9849177f3",
+    "src/paired_metrics.rs": "07d065c5b6771585d6e3344b9d6310321bc190e62904861fc25d97754df0951a",
+    "src/report.rs": "c565765f54b8a67872ca6634067104c3fd568c54f771f489ca6fb7ec8bdda396",
+    "src/runner.rs": "5dd07a3505a226ba4515922e9f1bcb242d7f5aa2d1626bdb874a3fe1b0589b17",
+    "src/selection.rs": "099b7d1ec1334a2207b53726c8392e7e6ecc5539abcb304f63e5d461d28e52c0",
+    "src/structure.rs": "1274327716fbe1afa8d59fe287f1dc13d24c502438954d245a1bf95dc35f365a",
+    "src/train_data.rs": "ac2e92d39fc0fae0b3a760667311a1a53c854617d0bbf86bd6494523c174eb93",
+    "src/workflow.rs": "85caf469a049fe65b7bc11af93bfeb5eb8adac06902dac34ec81b1666ca9e388"
+  },
+  "parent_code_sha256": "602c7150d5434422807ef2e637450dab52190139ffa2559d84bbffc9294193b6",
+  "v1_sources": {
+    "descubrimiento/AGENTS.md": "77acc042f012693be7b4a1453a90edc10044436a8359e99a708ecebaf7c6b72d",
+    "descubrimiento/Cargo.lock": "01a204d335f262ec30f42ce4db2478d38d60aebb0a474d379662d06ce1fe7367",
+    "descubrimiento/Cargo.toml": "9e731e5e5103c1d3b349a1a493b86f3b040d8e50f648b68d57e5cc9dc892dbd4",
+    "descubrimiento/README.md": "86cee1ec6a93bc88e0c849ed7388c185595761e8e703b72651c2383f44cac2ed",
+    "descubrimiento/docs/PROTOCOLO_DESCUBRIMIENTO.md": "2a2688b89b7d08f9181bf22ab5718f247be47809b25d5b47e737a7d08af410e3",
+    "descubrimiento/docs/RESULTADOS_DESCUBRIMIENTO.md": "ea47b93289355e56d8bfcb0de606fce6abd68fb4cbec01abc96bb8b251dd826b",
+    "descubrimiento/protocol.toml": "f58d13c21b9a64e45ce1ac98f69db205286650a8f452164c5e7be69e57aa5b64",
+    "descubrimiento/src/config.rs": "b1a93303c5e404d48d280aaa4e61654715a3eaa12c3129418b202c4a96378955",
+    "descubrimiento/src/discovery.rs": "8404ca90d6984261279a3bf631538ef6a666ac5cfca31e82115aee058b29bbba",
+    "descubrimiento/src/lib.rs": "53170fe50914af2ac436b6e77fc1bff0b3e1f79c9a1231f05c82682b976366e6",
+    "descubrimiento/src/main.rs": "8a7e41cee7d8d04a14c184010dd3f411a53400ca954c66ba8ccb8143f50bd915",
+    "descubrimiento/src/workflow.rs": "62d530db72839dd38fbac0ad3a9268e5322da0a36e28c6496a60b1af481c7cae"
+  },
+  "v1_exclusions_sha256": "ed875bdee69dc25fe24b7b6e1601dbfe7f5ed1445c7a5f6f427bb0d2839b3c41",
+  "parent_holdout_ledger_sha256": "b9e742e68bb0395a346ad76145760bd51ad92ccf994713385aa23947b561d36e",
+  "official_snapshot": {
+    "head": "705282b9ec9d5ddee90d6f80074d7daf2fbcb912",
+    "status_sha256": "2cab62662903a4950ed929349779fc5ebfbb06d6d11d27b50a449cd70ac17b02",
+    "unstaged_diff_sha256": "49e419196f859bb0988af42f01ef956d9b7b896389d618a2a9f701f2dac4fe22",
+    "head_diff_sha256": "49e419196f859bb0988af42f01ef956d9b7b896389d618a2a9f701f2dac4fe22",
+    "untracked_content_sha256": "a1a0ec2e0bb7ad37962666a0fe646e67a4912b96c6c2d586055ca6050166f789"
+  },
+  "train_declarations_sha256": "c66b1b0f910849d2feb6baaf1deaa8d221beb1f2aa0db447e65b86548ba07022",
+  "train_input": {
+    "split": "train",
+    "path": "/Users/enriquec/Edicion_libros/cursos II 2026/sistema-inteligencia-causal-estudiante-main/07_docencia/prototipo_ml_causal/data_benchmark_causal/causal_benchmark_synthetic/datasets/synthetic/ihdp/observed_train.csv",
+    "n_rows": 448,
+    "sha256": "9af867184cb26c7f528e792661fae1836ea342c42010fa79ea27a8c67b80825d"
+  },
+  "structure_discovery_sha256": "5a4e20f96c1cced1f1dd43420a271aae042ac9fb80585bfa98e4d815fe7d6ea6",
+  "systematic_catalog_sha256": "8b2bc4e1481180ec57c56c055f87a978f2e198f1641945507a2b9ac8e41d9bbf",
+  "executable_dags": [
+    {
+      "name": "013c78e42c819c7a5d1d5db39659546cbe90cd3cfa091a754e60b34fc58ae54a",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "pen",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "bw",
+        "pen",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "bw",
+        "pen",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "0156de94d78e101c89152ad2a3114f5fb61aee257f602e11169e5cdb55c3cc4b",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "bw",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "bw",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "03ba0adcdefbe201ef5e4637356d24e4d3bd38b326da6053d1d63e7b52e38920",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "cig",
+        "mom.lths"
+      ],
+      "treatment_parents": [
+        "bw",
+        "cig",
+        "mom.lths"
+      ],
+      "outcome_parents": [
+        "bw",
+        "cig",
+        "mom.lths"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "06fe5a0684888b981c8c967ae56f2f22acad62a734de16bddb2f7f54df7241d3",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "preterm",
+        "tex"
+      ],
+      "treatment_parents": [
+        "bw",
+        "preterm",
+        "tex"
+      ],
+      "outcome_parents": [
+        "bw",
+        "preterm",
+        "tex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "0e92fa86880db81c97b042940833cf91c97f69ae82c7953b304683fb0909880b",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "cig",
+        "ein",
+        "mom.hs",
+        "nnhealth",
+        "sex"
+      ],
+      "treatment_parents": [
+        "bw",
+        "cig",
+        "ein",
+        "mom.hs",
+        "nnhealth",
+        "sex"
+      ],
+      "outcome_parents": [
+        "bw",
+        "cig",
+        "ein",
+        "mom.hs",
+        "nnhealth",
+        "sex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "0ed419cb801e309fd277aa08d1fb0af915a189fa17a3c9a7bb5da69d81dc548d",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "mom.hs"
+      ],
+      "treatment_parents": [
+        "bw",
+        "mom.hs"
+      ],
+      "outcome_parents": [
+        "bw",
+        "mom.hs"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "157c05b84876eb65f4b06f295b8d2edb0f02663fae1363c10aef5cecc7fc047a",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "momage",
+        "prenatal",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "bw",
+        "momage",
+        "prenatal",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "bw",
+        "momage",
+        "prenatal",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "1b8d1d1065124f7da1536c6f37e3c9c54342716ac5114b56ea040c1e0e538a98",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "har"
+      ],
+      "treatment_parents": [
+        "bw",
+        "har"
+      ],
+      "outcome_parents": [
+        "bw",
+        "har"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "1bbb64de1847e8f0bab16cf7d592eb012342f29073cf7d69c09f0a76a57313f8",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "sex"
+      ],
+      "treatment_parents": [
+        "bw",
+        "sex"
+      ],
+      "outcome_parents": [
+        "bw",
+        "sex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "20b2abf235f2fae53b7ee4c4792dc9178dfbc045acd4b3fc439b98f077eb752d",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "b.head",
+        "bw",
+        "was"
+      ],
+      "treatment_parents": [
+        "b.head",
+        "bw",
+        "was"
+      ],
+      "outcome_parents": [
+        "b.head",
+        "bw",
+        "was"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "2361d716c17f3c728ea2f65c8971c7e10fb5b2fdb1acaa04b82b0fee07db372a",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "drugs"
+      ],
+      "treatment_parents": [
+        "drugs"
+      ],
+      "outcome_parents": [
+        "drugs"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "247aae48c9c653d90294c3f9dfac86b7166d66749bdc908cc2b0371915d7e1ef",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "nnhealth"
+      ],
+      "treatment_parents": [
+        "nnhealth"
+      ],
+      "outcome_parents": [
+        "nnhealth"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "2495be7c85a72fd41539585f24df5f48d984195b84849af28cfd84d1119bae0f",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "b.head",
+        "bw",
+        "drugs",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "b.head",
+        "bw",
+        "drugs",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "b.head",
+        "bw",
+        "drugs",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "276467cc843a2b3e69f738eecba3cedeb4ca915875ce4c0d10a7a01b9e711bda",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "b.head",
+        "bw"
+      ],
+      "treatment_parents": [
+        "b.head",
+        "bw"
+      ],
+      "outcome_parents": [
+        "b.head",
+        "bw"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "2ec8e8835b210cfed2ce259b0dbe614c19d08baa93f0fc681a3e8c487ecb9d05",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "mom.lths",
+        "tex"
+      ],
+      "treatment_parents": [
+        "bw",
+        "mom.lths",
+        "tex"
+      ],
+      "outcome_parents": [
+        "bw",
+        "mom.lths",
+        "tex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "30631d49d174d4323ab6acef24983823384409086dd121905280c05b9b5ae53d",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "cig",
+        "nnhealth",
+        "prenatal",
+        "sex"
+      ],
+      "treatment_parents": [
+        "bw",
+        "cig",
+        "nnhealth",
+        "prenatal",
+        "sex"
+      ],
+      "outcome_parents": [
+        "bw",
+        "cig",
+        "nnhealth",
+        "prenatal",
+        "sex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "30fe30c9c43087430e05f247dd9f2d58cb8be3f9ddec78ebc2fd53023de8ee57",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "drugs",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "bw",
+        "drugs",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "bw",
+        "drugs",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "33407d6d4e12c1defa1aa411be383ce8903f54f050959392e78353f16a87b1c0",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "cig",
+        "drugs",
+        "mom.hs",
+        "nnhealth"
+      ],
+      "treatment_parents": [
+        "bw",
+        "cig",
+        "drugs",
+        "mom.hs",
+        "nnhealth"
+      ],
+      "outcome_parents": [
+        "bw",
+        "cig",
+        "drugs",
+        "mom.hs",
+        "nnhealth"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "3ca08bce7f38fbb8a7e45b7b499de3395eef757989df3509f17958c0d1aefd5d",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "ark",
+        "bw",
+        "first",
+        "nnhealth",
+        "sex"
+      ],
+      "treatment_parents": [
+        "ark",
+        "bw",
+        "first",
+        "nnhealth",
+        "sex"
+      ],
+      "outcome_parents": [
+        "ark",
+        "bw",
+        "first",
+        "nnhealth",
+        "sex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "4cebbaade6c086b4eae631e00548fc5b1e04e2b674d8a45820fe5b2cafcdf2c1",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "ark",
+        "bw",
+        "first",
+        "mom.hs",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "ark",
+        "bw",
+        "first",
+        "mom.hs",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "ark",
+        "bw",
+        "first",
+        "mom.hs",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "4d215703ffc4ee0fa29244b07f47bb6e8db6f679f878284650d668d4771c0b63",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "b.head"
+      ],
+      "treatment_parents": [
+        "b.head"
+      ],
+      "outcome_parents": [
+        "b.head"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "4e85411c3f7e3885fe708eb333faa55eaf4047c80ff01480a73f114d867a5a89",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "cig",
+        "ein",
+        "mom.hs",
+        "nnhealth"
+      ],
+      "treatment_parents": [
+        "bw",
+        "cig",
+        "ein",
+        "mom.hs",
+        "nnhealth"
+      ],
+      "outcome_parents": [
+        "bw",
+        "cig",
+        "ein",
+        "mom.hs",
+        "nnhealth"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "5289aea80c0aaf28b7e0c2053e58a062839b0d7c1aea03708a04bdeaecb59a4c",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "cig",
+        "drugs",
+        "mom.hs",
+        "nnhealth",
+        "sex"
+      ],
+      "treatment_parents": [
+        "bw",
+        "cig",
+        "drugs",
+        "mom.hs",
+        "nnhealth",
+        "sex"
+      ],
+      "outcome_parents": [
+        "bw",
+        "cig",
+        "drugs",
+        "mom.hs",
+        "nnhealth",
+        "sex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "54e2f57251edea6edb842be4b34d4c81e109066d1acc8ec15c2645b303f10fd5",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "preterm",
+        "sex"
+      ],
+      "treatment_parents": [
+        "preterm",
+        "sex"
+      ],
+      "outcome_parents": [
+        "preterm",
+        "sex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "56c5f7b76235393cb47d7543ec8647c460eac3b03bb24ae47760a71725d9d930",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "cig",
+        "mom.hs",
+        "nnhealth"
+      ],
+      "treatment_parents": [
+        "bw",
+        "cig",
+        "mom.hs",
+        "nnhealth"
+      ],
+      "outcome_parents": [
+        "bw",
+        "cig",
+        "mom.hs",
+        "nnhealth"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "593c39d3e1462597b87872cdb8a165c46c7029c1b28313fe870266dd65816a28",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "b.head",
+        "bw",
+        "cig",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "b.head",
+        "bw",
+        "cig",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "b.head",
+        "bw",
+        "cig",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "5b840851eb198cc03594589e4037bbb2582e81b431b3b9f7f955b8c2782ca135",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "was"
+      ],
+      "treatment_parents": [
+        "bw",
+        "was"
+      ],
+      "outcome_parents": [
+        "bw",
+        "was"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "5bc20cbc97a383e63c373af7884d922b4b8931b82223ab9a0b5ce03b0b33d023",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "b.head",
+        "bw",
+        "cig",
+        "preterm",
+        "sex"
+      ],
+      "treatment_parents": [
+        "b.head",
+        "bw",
+        "cig",
+        "preterm",
+        "sex"
+      ],
+      "outcome_parents": [
+        "b.head",
+        "bw",
+        "cig",
+        "preterm",
+        "sex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "5c0db11d5c3d7613f34045c4dcc023d1bf27facacaf34e9a879fc2efdbb89667",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "work.dur"
+      ],
+      "treatment_parents": [
+        "bw",
+        "work.dur"
+      ],
+      "outcome_parents": [
+        "bw",
+        "work.dur"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "62ad4c9245e21790a9eb54aea662370c8874d590b60ebd0beebc498c032b23ca",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "mom.lths",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "bw",
+        "mom.lths",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "bw",
+        "mom.lths",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "63b4d604a4529d49637f5fb76d9e13515bbe141edffbc7e23c72ff106db6eeb1",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "ein",
+        "mom.hs",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "bw",
+        "ein",
+        "mom.hs",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "bw",
+        "ein",
+        "mom.hs",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "6902890b11d7c169490b01dcbb5f36a7b4eecc5d1f4b98aa96fa762d926fc31c",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "ark",
+        "b.head",
+        "bw",
+        "first",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "ark",
+        "b.head",
+        "bw",
+        "first",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "ark",
+        "b.head",
+        "bw",
+        "first",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "6a498bfe52e18b0151a2cc0278f3ef28d2987a7085d739a62e6ec878dd037903",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "cig",
+        "nnhealth",
+        "prenatal"
+      ],
+      "treatment_parents": [
+        "bw",
+        "cig",
+        "nnhealth",
+        "prenatal"
+      ],
+      "outcome_parents": [
+        "bw",
+        "cig",
+        "nnhealth",
+        "prenatal"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "7843aaef6796a623995ce67173e103b6f68d7672972e5adec5b31639a29410b4",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "b.head",
+        "bw",
+        "preterm",
+        "sex"
+      ],
+      "treatment_parents": [
+        "b.head",
+        "bw",
+        "preterm",
+        "sex"
+      ],
+      "outcome_parents": [
+        "b.head",
+        "bw",
+        "preterm",
+        "sex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "7ad5d0397a3f25dcd21c505e68306893cd3ada6d233e271b38e53f1906ab634a",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "drugs",
+        "mom.hs",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "bw",
+        "drugs",
+        "mom.hs",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "bw",
+        "drugs",
+        "mom.hs",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "7d4a9acb9e453f705e83056fc24cb651429c933171298fb0956e3a685090e0ca",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw"
+      ],
+      "treatment_parents": [
+        "bw"
+      ],
+      "outcome_parents": [
+        "bw"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "816220740e92437399dbaa65a35b0ac54fb01869ee7a2a10f0618b5fe23a8225",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "ein",
+        "nnhealth"
+      ],
+      "treatment_parents": [
+        "bw",
+        "ein",
+        "nnhealth"
+      ],
+      "outcome_parents": [
+        "bw",
+        "ein",
+        "nnhealth"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "87f5adf39a31153079d5dc97492a8b6b21fe61ab22c22cc77be1db2c0b4098a3",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "nnhealth",
+        "prenatal"
+      ],
+      "treatment_parents": [
+        "bw",
+        "nnhealth",
+        "prenatal"
+      ],
+      "outcome_parents": [
+        "bw",
+        "nnhealth",
+        "prenatal"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "9b112c835113d02ed7fd4e54e28ed6760c2d5a8a9490425ebdf049fe61906433",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "prenatal",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "bw",
+        "prenatal",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "bw",
+        "prenatal",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "9e6fbde5e12bb1f1399654638c3da0db8be8d97c9571dc0beb63fcde7c4b38e1",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "ark",
+        "bw",
+        "first",
+        "nnhealth"
+      ],
+      "treatment_parents": [
+        "ark",
+        "bw",
+        "first",
+        "nnhealth"
+      ],
+      "outcome_parents": [
+        "ark",
+        "bw",
+        "first",
+        "nnhealth"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "9f0bd2b95e82218e9954ba3c5ca355d70c1ccc8b6f4c08f887191b9b3f47c98b",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "b.head",
+        "bw",
+        "nnhealth"
+      ],
+      "treatment_parents": [
+        "b.head",
+        "bw",
+        "nnhealth"
+      ],
+      "outcome_parents": [
+        "b.head",
+        "bw",
+        "nnhealth"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "a191d3490d8dc25189c10e1302eb6d08e12cff64076a905ce2b0dcefb0d48726",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "birth.o",
+        "bw"
+      ],
+      "treatment_parents": [
+        "birth.o",
+        "bw"
+      ],
+      "outcome_parents": [
+        "birth.o",
+        "bw"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "a23c61bdb96ecbaa98ec6f1be85d2fbdd5a1ba64d57a21d1a82ff37e414a853a",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "b.head",
+        "bw",
+        "cig",
+        "drugs",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "b.head",
+        "bw",
+        "cig",
+        "drugs",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "b.head",
+        "bw",
+        "cig",
+        "drugs",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "a3b8bbe102133f7c6b76ce46a82bdc4ce150d20244c8757157ac725c2d65f286",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "nnhealth"
+      ],
+      "treatment_parents": [
+        "bw",
+        "nnhealth"
+      ],
+      "outcome_parents": [
+        "bw",
+        "nnhealth"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "a6d64904909ee833ba337366797a43a7373dd6ec982dd179473577ab887eb5e6",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "ein",
+        "nnhealth",
+        "sex"
+      ],
+      "treatment_parents": [
+        "bw",
+        "ein",
+        "nnhealth",
+        "sex"
+      ],
+      "outcome_parents": [
+        "bw",
+        "ein",
+        "nnhealth",
+        "sex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "a9efbc678d84a38ecc542e885eab3c5748e137fb49aa6229ad4c1bc7d9403167",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "b.head",
+        "bw",
+        "cig",
+        "ein",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "b.head",
+        "bw",
+        "cig",
+        "ein",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "b.head",
+        "bw",
+        "cig",
+        "ein",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "b1b954ae2858713d763d66ccb2fd7325d7cc6c8d501ae433b8ab0d88f97b9c37",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "ark",
+        "bw",
+        "cig",
+        "first",
+        "mom.hs",
+        "nnhealth"
+      ],
+      "treatment_parents": [
+        "ark",
+        "bw",
+        "cig",
+        "first",
+        "mom.hs",
+        "nnhealth"
+      ],
+      "outcome_parents": [
+        "ark",
+        "bw",
+        "cig",
+        "first",
+        "mom.hs",
+        "nnhealth"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "b3af92dc66bc28d57d3cf75c72c2e8627d07effae64e4a96442a30ca802e61c6",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "mom.hs",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "bw",
+        "mom.hs",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "bw",
+        "mom.hs",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "b3dd5b3b7c16201b45d92e3bc44571dd01b19f9ca536ee1fd19c58e176ff1f7b",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "b.head",
+        "bw",
+        "ein",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "b.head",
+        "bw",
+        "ein",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "b.head",
+        "bw",
+        "ein",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "b4388fbe2bdfe8983a1b83b8893d772f9d47bf42a14a87814bc29800ad84280b",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "first"
+      ],
+      "treatment_parents": [
+        "first"
+      ],
+      "outcome_parents": [
+        "first"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "b444b2c9a2e728e43423578e0878eca323c9b9df2166293120fb1628d4732961",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "drugs",
+        "nnhealth"
+      ],
+      "treatment_parents": [
+        "bw",
+        "drugs",
+        "nnhealth"
+      ],
+      "outcome_parents": [
+        "bw",
+        "drugs",
+        "nnhealth"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "b4aa5f3f7f48d3424d1364a472dc2f0b9576887085195dec63bd86980b696f03",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "birth.o",
+        "bw",
+        "mom.lths",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "birth.o",
+        "bw",
+        "mom.lths",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "birth.o",
+        "bw",
+        "mom.lths",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "b7bfd8c0ecc78e166fa03b2f7ce49b9035e84d89b4d624c8dbd79888a92e585d",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "ein",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "bw",
+        "ein",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "bw",
+        "ein",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "bc59fda7364ca9464afde91d0e67ef6ce08ecc455578ce355d3065a95d7af49f",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "birth.o",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "birth.o",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "birth.o",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "c1a82fab2185e69116078c55cd09a531fcdcdc76d9407c456b0a66ee265a13a2",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "ark",
+        "bw",
+        "first",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "ark",
+        "bw",
+        "first",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "ark",
+        "bw",
+        "first",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "c39db25a0b7a6eb2b723e68d67d84d554c4083d634b3d6c07c6fe402316974c1",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "b.head",
+        "bw",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "b.head",
+        "bw",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "b.head",
+        "bw",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "c43ad22a8a75ee174c05d18ed55505b608eb3f00a51f7592daebc123f170d03d",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "drugs",
+        "nnhealth",
+        "sex"
+      ],
+      "treatment_parents": [
+        "bw",
+        "drugs",
+        "nnhealth",
+        "sex"
+      ],
+      "outcome_parents": [
+        "bw",
+        "drugs",
+        "nnhealth",
+        "sex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "c51615410e3054ee37732433b72297e6b656d729bf4fd6af217453468651e926",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "ark",
+        "bw"
+      ],
+      "treatment_parents": [
+        "ark",
+        "bw"
+      ],
+      "outcome_parents": [
+        "ark",
+        "bw"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "c99c8d17300873e88821e1ff218d4ba8d20d09df052ea6a53217c4f301cff6d1",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "tex"
+      ],
+      "treatment_parents": [
+        "bw",
+        "tex"
+      ],
+      "outcome_parents": [
+        "bw",
+        "tex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "d0d1f6c21fb00c69f4c84334dd89375d0809a425a1a54c4bbf63480f994fe3d8",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "sex"
+      ],
+      "treatment_parents": [
+        "sex"
+      ],
+      "outcome_parents": [
+        "sex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "dc9d009fa43bc92201949f02f51a10bb5e7cc562358952439c9a1eea8bed44d4",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "nnhealth",
+        "prenatal",
+        "sex"
+      ],
+      "treatment_parents": [
+        "bw",
+        "nnhealth",
+        "prenatal",
+        "sex"
+      ],
+      "outcome_parents": [
+        "bw",
+        "nnhealth",
+        "prenatal",
+        "sex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "ecdc692ce9f50c8e11d24bb95651c537c51b319d50089aacb7fefc72a8775921",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "ark",
+        "bw",
+        "cig",
+        "first",
+        "mom.hs",
+        "nnhealth",
+        "sex"
+      ],
+      "treatment_parents": [
+        "ark",
+        "bw",
+        "cig",
+        "first",
+        "mom.hs",
+        "nnhealth",
+        "sex"
+      ],
+      "outcome_parents": [
+        "ark",
+        "bw",
+        "cig",
+        "first",
+        "mom.hs",
+        "nnhealth",
+        "sex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "edfb380b12cc3ebc5e9fc032697400ef2c5f50f1516fdf30b2404f83cdc74396",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "birth.o",
+        "bw",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "birth.o",
+        "bw",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "birth.o",
+        "bw",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "efaed39956b265cdecd627225bbdfcfd316ef2fd3f5dbae5fa1ad5ab0e3251e2",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "b.head",
+        "bw",
+        "mom.hs",
+        "preterm",
+        "sex"
+      ],
+      "treatment_parents": [
+        "b.head",
+        "bw",
+        "mom.hs",
+        "preterm",
+        "sex"
+      ],
+      "outcome_parents": [
+        "b.head",
+        "bw",
+        "mom.hs",
+        "preterm",
+        "sex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "f313f2a9451ade5a2607457e0573fda1168a5eec5c9e1bf217db329397977d06",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "mom.lths"
+      ],
+      "treatment_parents": [
+        "bw",
+        "mom.lths"
+      ],
+      "outcome_parents": [
+        "bw",
+        "mom.lths"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "f8cffd5d49a35d56886b93e0c1c35948afbf136498aaf94d81c8efb61e45b36c",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "ark",
+        "b.head",
+        "bw",
+        "cig",
+        "first",
+        "preterm"
+      ],
+      "treatment_parents": [
+        "ark",
+        "b.head",
+        "bw",
+        "cig",
+        "first",
+        "preterm"
+      ],
+      "outcome_parents": [
+        "ark",
+        "b.head",
+        "bw",
+        "cig",
+        "first",
+        "preterm"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "f94ddacd262473e64fe80891f3ff73d0c0ad69caad63a89e745a1e2e7768b13e",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "mom.lths"
+      ],
+      "treatment_parents": [
+        "mom.lths"
+      ],
+      "outcome_parents": [
+        "mom.lths"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "fc2c02dc150fe47f8f1b34c543ca1a7abd47b4a174bf13ce7db5d7b2ffdee1f7",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "mom.hs"
+      ],
+      "treatment_parents": [
+        "mom.hs"
+      ],
+      "outcome_parents": [
+        "mom.hs"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    },
+    {
+      "name": "fceba2bc53c5ac238f7c56c4d0be7170cb1f9a0c057efc80d31f934f02167ce5",
+      "description": "Z es un testigo backdoor explícitamente verificado en cada DAG de origen. adjustment_set, treatment_parents y outcome_parents se fijan todos a Z únicamente como interfaz común de nuisances y features CATE; no afirman que esas variables sean los padres gráficos reales de D o Y. Los padres verdaderos permanecen en DagCatalogEntry y en la identificación del PDAG de origen. negative_control_variable es la variable de calibración y test_exposure_exclusions=true conserva las pruebas de exclusión de exposición; ninguna opción prueba el DAG ni elimina confusión latente.",
+      "adjustment_set": [
+        "bw",
+        "mia",
+        "tex"
+      ],
+      "treatment_parents": [
+        "bw",
+        "mia",
+        "tex"
+      ],
+      "outcome_parents": [
+        "bw",
+        "mia",
+        "tex"
+      ],
+      "negative_control_variable": "bw",
+      "test_exposure_exclusions": true
+    }
+  ],
+  "validation_planned": true,
+  "config": {
+    "schema_version": "3.0",
+    "protocol_id": "cate_descubrimiento_ihdp_v3",
+    "official_root": "../../prototipo_ml_causal",
+    "output_root": "runs",
+    "scenario": "synthetic/ihdp",
+    "execution_authorized": true,
+    "repeats": 3,
+    "v1_run": "../descubrimiento/runs/cate_descubrimiento_ihdp_v1",
+    "base": {
+      "treatment": "treatment",
+      "outcome": "outcome",
+      "all_covariates": [
+        "bw",
+        "b.head",
+        "preterm",
+        "birth.o",
+        "nnhealth",
+        "momage",
+        "sex",
+        "twin",
+        "b.marr",
+        "mom.lths",
+        "mom.hs",
+        "mom.scoll",
+        "cig",
+        "first",
+        "booze",
+        "drugs",
+        "work.dur",
+        "prenatal",
+        "ark",
+        "ein",
+        "har",
+        "mia",
+        "pen",
+        "tex",
+        "was"
+      ],
+      "calibration_variable": "bw",
+      "folds": 5,
+      "base_seed": 20261117,
+      "placebo_repetitions": 20,
+      "second_stage_ridge_grid": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "propensity_l2": 0.1,
+      "outcome_ridge": 1.0,
+      "probability_clip": [
+        0.02,
+        0.98
+      ],
+      "thresholds": {
+        "min_support_fraction": 0.8,
+        "min_ess_fraction": 0.2,
+        "max_weighted_smd_abs": 0.25,
+        "alpha_conditional_independence": 0.05,
+        "refuted_dag_is_ineligible": true,
+        "negative_control_is_ineligible": false,
+        "max_loss_ratio_to_best_baseline": 1.0
+      }
+    },
+    "discovery": {
+      "provisional_loss_gate": true,
+      "screen_refuted_dags_before_fitting": true,
+      "screen_failed_support_before_fitting": true
+    },
+    "structure": {
+      "bootstrap_replicates": 8,
+      "seed": 20261118,
+      "alphas": [
+        0.01,
+        0.05
+      ],
+      "max_conditioning_sets": [
+        1,
+        2
+      ]
+    },
+    "identification": {
+      "max_undirected_edges": 20,
+      "max_orientation_states": 50000,
+      "max_dags_per_pdag": 128,
+      "max_adjustment_states_per_dag": 50000,
+      "max_adjustment_sets_per_dag": 128
+    }
+  },
+  "scope_and_permissions": "PC-stable exclusivamente con observed_train.csv y splits.json antes del preregistro. El preregistro congela discovery, catálogo y ejecutables antes de abrir observed_validation.csv; validation se abre sólo en run y únicamente si hay ejecutables. Jamás test, truth, y0, y1, tau, PEHE ni promoción. Escritura create_new sólo en esta corrida v3; v1, base y oficial son de sólo lectura. Revisión humana únicamente posterior al sello.",
+  "holdout_access_implemented": false
+}

@@ -27,6 +27,7 @@ La guía completa de dependencias está en [`docs/REQUISITOS_NOTEBOOKS.md`](docs
 - `03_notebooks_caso_estudio/notebooks/A2_dml_ihdp_medium.ipynb`
 - `03_notebooks_caso_estudio/notebooks/A3_cate_meta_learners_ihdp.ipynb`
 - `03_notebooks_caso_estudio/notebooks/A4_policy_uplift_ihdp.ipynb`
+- `03_notebooks_caso_estudio/notebooks/A5_panel_dml_iv.ipynb`
 
 ### Contenido técnico
 

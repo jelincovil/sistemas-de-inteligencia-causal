@@ -1,0 +1,19 @@
+[package]
+name = "champion_experimental_v1"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.104"
+clap = { version = "4.6.8", features = ["derive"] }
+laboratorio_cate = { path = ".." }
+laboratorio_cate_busqueda_cate_v3 = { path = "../busqueda_cate_v3" }
+rand = "0.8.5"
+rand_chacha = "0.3.1"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = { version = "1.0.154", features = ["float_roundtrip"] }
+sha2 = "0.11.1"
+toml = "1.2.1"
+
+[dev-dependencies]
+tempfile = "3.27.0"
